@@ -1,0 +1,15 @@
+{
+  "name": "SI-PBJ | Administrasi Pengadaan Barang/Jasa",
+  "short_name": "SI-PBJ 045",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#074C59",
+  "theme_color": "#074C59",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23074C59'/%3E%3Crect x='24' y='24' width='464' height='464' rx='80' fill='none' stroke='%23DF9E1D' stroke-width='20'/%3E%3Ctext x='256' y='295' font-family='Arial,sans-serif' font-size='150' font-weight='bold' fill='%23F5BE41' text-anchor='middle'%3EPBJ%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
